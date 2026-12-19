@@ -28,4 +28,4 @@ End-to-end transportation analytics on **Databricks**: GoodCabs intercity cab da
 
 ## Tech stack
 
-Databricks · Unity Catalog · Spark Declarative Pipelines · Auto Loader · Auto CDC · Delta Lake · PySpark · SQL · Lakeflow Jobs · AI/BI Dashboards
+Databricks · Unity Catalog · Spark Declarative Pipelines · Auto Loader · Auto CDC · Delta Lake · PySpark · SQL · Lakeflow Jobs · BI Dashboards
