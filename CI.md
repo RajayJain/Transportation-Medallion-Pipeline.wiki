@@ -1,5 +1,3 @@
-# CI
-
 GitHub Actions workflow `.github/workflows/lint.yml` — runs on every push/PR that touches `bronze/`, `silver/`, `gold/`, or the config files, plus manual runs.
 
 | Job | Tool | Scope | Config |
