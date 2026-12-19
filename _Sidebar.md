@@ -11,10 +11,9 @@
 
 **Deliverables**
 * [[Dashboard]]
-* [[Orchestration]]
 
 **Operations**
-* [[Setup and Reproduction]]
+* [[Setup & Reproduction]]
 * [[CI]]
 
 ---
