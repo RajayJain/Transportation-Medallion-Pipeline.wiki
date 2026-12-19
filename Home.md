@@ -10,8 +10,7 @@ End-to-end transportation analytics on **Databricks**: GoodCabs intercity cab da
 * [[Silver Layer]] — cleaning, validation, Auto CDC
 * [[Gold Layer]] — fact table + per-city views
 * [[Dashboard]] — AI/BI dashboard and snapshots
-* [[Orchestration]] — pipeline and Lakeflow Job settings
-* [[Setup and Reproduction]] — run it in your own workspace
+* [[Setup & Reproduction]] — run it in your own workspace
 * [[CI]] — linting pipeline
 
 ## Repository layout
