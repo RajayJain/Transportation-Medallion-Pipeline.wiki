@@ -9,7 +9,7 @@ End-to-end transportation analytics on **Databricks**: GoodCabs intercity cab da
 * [[Bronze Layer]] — raw ingestion from UC Volumes
 * [[Silver Layer]] — cleaning, validation, Auto CDC
 * [[Gold Layer]] — fact table + per-city views
-* [[Dashboard]] — AI/BI dashboard and snapshots
+* [[Dashboard]] — BI dashboard and snapshots
 * [[Setup & Reproduction]] — run it in your own workspace
 * [[CI]] — linting pipeline
 
